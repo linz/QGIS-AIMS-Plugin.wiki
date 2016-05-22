@@ -19,7 +19,11 @@ Once the minimum fields are populated click the button submit. If no warnings ar
 To re-position and AIMS feature, left click on a feature (if the feature is stacked, select from the pop-up dialogue indicating which features are to be move) and right click the features new position. If no warnings are displayed the repositioned feature(s) will then be visible in the review table, awaiting review. 
 
 ### Update Feature
-![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/resources/updateaddress.png) Select this tool and click on a feature (if the feature is stacked, select from the pop-up dialogue as to indicate which feature is to be updated). Once a feature has been selected the feature form (on the left) will be displayed. Use this form to make the required edits to the feature and push the 'Submit' button. If no warnings are displayed the updated feature will be visible in the review table, awaiting review. 
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/resources/updateaddress.png)
+
+Select this tool and click on a feature (if the feature is stacked, select from the pop-up dialogue as to indicate which feature is to be updated). Once a feature has been selected the feature form (on the left) will be displayed. Use this form to make the required edits to the feature and push the 'Submit' button. If no warnings are displayed the updated feature will be visible in the review table, awaiting review. 
 
 ### Retire Feature
-![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/resources/deleteaddress.png)  Select the tool. Select a  feature(s) to retire. If no warnings are displayed the retired feature will be visible in the review table, awaiting review. 
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/resources/deleteaddress.png) 
+
+Select the tool. Select a  feature(s) to retire. If no warnings are displayed the retired feature will be visible in the review table, awaiting review. 
