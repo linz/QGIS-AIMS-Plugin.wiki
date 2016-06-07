@@ -14,4 +14,5 @@
 - [Prerequisites](https://github.com/linz/QGIS-AIMS-Plugin/wiki/Prerequisites)
 
 #### Developer Notes
-- [Dev Notes]https://github.com/linz/QGIS-AIMS-Plugin/wiki/Developer-Notes
+
+- [Dev Notes](https://github.com/linz/QGIS-AIMS-Plugin/wiki/Developer-Notes)
