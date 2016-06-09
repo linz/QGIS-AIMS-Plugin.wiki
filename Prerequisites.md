@@ -4,8 +4,6 @@ You require QGIS 2.8 with the following plugins;
 * LINZ Maps
 * Imagery
 
-Create a folder on your G drive. I’ve created G:\QGIS28.
-Copy the GIS-OSGeo4W-2.8.7-1-Setup-x86 from L:\Share\Pete to your new folder and double click on it. This installs QGIS.
 With QGIS 2.8 open, click on Plugins, Manage and Install Plugins, Settings. Make sure you’ve got all these repositories:
 * LINZMaps - URL http://qgis.mapsolutions.com.au/qgis/plugins.xml
 * LINZ - URL http://qgisplugins.ad.linz.govt.nz/plugin_xml.php
