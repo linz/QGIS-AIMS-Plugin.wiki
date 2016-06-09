@@ -16,9 +16,5 @@ Then, within Manage and Install Plugins, All, select
 * Import Image Tool, install plugin (Imagery)
 * IntraMaps QGIS Connector, install plugin (LINZ Maps)
 
-After installing or updating all plugins, turn on the four required plugins:
-* QGIS-AIMS-Plugin  
-* Import Image Tool  
-* IntraMaps QGIS Connector   You will have to enter your LINZ Maps user id and password each time you use the IntraMaps QGIS Connector.
-* Roads
+After installing or updating all plugins, turn on the four required plugins.
 
