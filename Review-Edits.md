@@ -2,7 +2,8 @@ Select a Change row from the top portion of the Review Queue. This will display 
 
 Highlight one address and select Display.
 
-The map will reposition to display the selected address. Select the Highlight Action tool to place a red box on the map around the selected address. 
+The map will reposition to display the selected address.   
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/resources/addresshighlight.png)  Select the Highlight Action tool to place a red box on the map around the selected address. 
 
 If there are warnings against the change it will not be possible to accept it. Warnings will be displayed in a Warnings box in the edit portion of the Review Queue.
 
