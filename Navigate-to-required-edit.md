@@ -3,8 +3,9 @@ The way that you navigate to the required edit depends on the format of the addr
 ##Spatial File
 For SHP or TAB files;
 Save the SHP or TAB file to TA Bulkdata. Drag the file into the map frame within QGIS.
+
 For a CSV with x,y;
-Save the CSV to TA Bulkdata. Select the Add Delimited Text Layer tool.
+Save the CSV to TA Bulkdata. Select the Add Delimited Text Layer tool.![AddDelimitedTextLayer](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/AddDelimitedTextLayer.png)
 
 Select the Layers tab, right click on the file you dragged in, select Open Attribute Table. You can sort by road if you require, just click the heading RoadName. You can add a label if you require, just double click the file name and turn on labels.
 
