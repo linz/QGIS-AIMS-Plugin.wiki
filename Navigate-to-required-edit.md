@@ -30,7 +30,7 @@ Open the Georeferencer tool (under Raster). From within the Georeferencer, open 
 The plan will now show on the map window. Double click on the plan file and set the transparency to 50%
 
 ###Imagery
-When you are placing the points, the 4819:2011 defines various address locations. Our preference for placement is;
+When you are placing the points, the 4819:2011 defines various address locations. Our preference for placement is;   
 1. TA Supplied coordinates  
 2. Building access point  
 3. Building centroid  
