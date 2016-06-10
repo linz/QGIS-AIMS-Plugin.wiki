@@ -9,12 +9,13 @@ Save the CSV to TA Bulkdata. Select the Add Delimited Text Layer tool.![AddDelim
 
 Select the Layers tab, right click on the file you dragged in, select Open Attribute Table. You can sort by road if you require, just click the heading RoadName. You can add a label if you require, just double click the file name and turn on labels.
 
-Click on the first address, then select Zoom to Selection. You may have to change your zoom scale to around 1:1000 to get a good view.
+Click on the first address, then select Zoom to Selection.![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/ZoomtoSelection.png) You may have to change your zoom scale to around 1:1000 to get a good view.
 
 You will be matching the geometry provided by the TA, so it doesn’t matter whether parcels are in place or not. It also doesn’t matter whether or not it matches imagery.
 
 ##Non-Spatial File
 Select Search from the IntraMaps QGIS Connector.  The IntraMaps Search pop-up will open. Navigate to the approximate location of the edit using a known address, road or appellation.
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/IntraMapsSearch.png)
 When you get to the location, if the required parcel does not exist you will need to georeference in a plan of the area.
 
 ###Georeference
