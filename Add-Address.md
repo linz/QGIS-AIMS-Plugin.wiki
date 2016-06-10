@@ -1,14 +1,16 @@
-Select the Create AIMS Feature tool and click on the map where you want the address point added. The Edit Feature tab will display.
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/resources/newaddresspoint.png)Select the Create AIMS Feature tool and click on the map where you want the address point added. The Edit Feature tab will display.
 
-Enter the new address number either into the Number Splitter field or into each of the separate number fields.
-Select the Select RCL Id tool and click on the road segment you want to link the address to.
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/EditFeatureForm.png)
+
+Enter the new address number either into the Number Splitter field or into each of the separate number fields.   
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/SelectRCL.png)Select the Select RCL Id tool and click on the road segment you want to link the address to.   
 Edit the Position Type to match the location you are placing the address, i.e.
 •	TA Supplied coordinates
 •	Building access point
 •	Building centroid
 •	Front centre setback
-•	Driveway frontage (slightly set back)
-•	Property centroid
+•	Driveway frontage
+•	Parcel centroid
 
 Select Submit.
 
