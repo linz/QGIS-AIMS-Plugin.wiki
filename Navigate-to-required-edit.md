@@ -31,12 +31,12 @@ The plan will now show on the map window. Double click on the plan file and set 
 
 ###Imagery
 When you are placing the points, the 4819:2011 defines various address locations. Our preference for placement is;
-1.	TA Supplied coordinates
-2.	Building access point
-3.	Building centroid
-4.	Front centre setback
-5.	Driveway frontage (slightly set back)
-6.	Property centroid
+1. TA Supplied coordinates  
+2. Building access point  
+3. Building centroid  
+4. Front centre setback  
+5. Driveway frontage (slightly set back)  
+6. Property centroid  
 
 ![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/4819GeocodeLocations.PNG)
 
