@@ -24,6 +24,7 @@ Create a JPG of the plan. (Use the snipping tool or similar to capture the image
 Open the Georeferencer tool (under Raster). From within the Georeferencer, open the JPG you created using the Open Raster tool.![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/OpenRaster.png)
 
 ![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/AddPoint.png)The Add Point tool is already selected, select a point on the image that you can recognise on the map pane of QGIS, then select that point on the map. Repeat this 5 times.
+
 ![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/StartGeoreferencing.png)Then select the Start Georeferencing tool. It will ask for a Transformation type, select Projective. Select the Browse button next to Output raster and accept the default filename. Ensure Load in QGIS when done is checked, and select OK.
 
 The plan will now show on the map window. Double click on the plan file and set the transparency to 50%
@@ -36,5 +37,10 @@ When you are placing the points, the 4819:2011 defines various address locations
 4.	Front centre setback
 5.	Driveway frontage (slightly set back)
 6.	Property centroid
-To enable you to see this, you will need to open the imagery for that area. Select the current imagery tool and click within the map window.
+
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/4819GeocodeLocations.PNG)
+
+To enable you to see this, you will need to open the imagery for that area.
+
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/CurrentImagery.PNG) Select the current imagery tool and click within the map window.
 
