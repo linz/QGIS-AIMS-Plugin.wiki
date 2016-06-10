@@ -36,7 +36,7 @@ When you are placing the points, the 4819:2011 defines various address locations
 3. Building centroid  
 4. Front centre setback  
 5. Driveway frontage (slightly set back)  
-6. Property centroid  
+6. Property centroid (we use parcel centroid)  
 
 ![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/4819GeocodeLocations.PNG)
 
