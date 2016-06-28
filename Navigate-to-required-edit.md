@@ -25,7 +25,7 @@ Open the Georeferencer tool (under Raster). From within the Georeferencer, open 
 
 ![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/AddPoint.png)The Add Point tool is already selected, select a point on the image that you can recognise on the map pane of QGIS, then select that point on the map. Repeat this 5 times.
 
-![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/StartGeoreferencing.png)Then select the Start Georeferencing tool. It will ask for a Transformation type, select Projective. Select the Browse button next to Output raster and accept the default filename. Ensure Load in QGIS when done is checked, and select OK.
+![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/StartGeoreferencing.png)Then select the Start Georeferencing tool. It will ask for a Transformation type, select Helmert. Select the Browse button next to Output raster and accept the default filename. Ensure Load in QGIS when done is checked, and select OK.
 
 The plan will now show on the map window. Double click on the plan file and set the transparency to 50%
 
