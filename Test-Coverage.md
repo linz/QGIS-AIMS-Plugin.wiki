@@ -40,7 +40,6 @@ There are many terms and definitions that are used to describe a wide range of s
 - Mostly used by operations
 - consists of minimal attempts to operate the software, designed to determine whether there are any basic problems that will prevent it from working at all.
 
-
 # AIMS 'UI Testing'
 
 This set of tests are run by the test team and consist of approx 300 tests.  The tests cover all the system functions, can be traced back to the Functional Requirements and cover both System and User Acceptance Testing.  The test documentation is kept by LINZ in a spreadsheet.
