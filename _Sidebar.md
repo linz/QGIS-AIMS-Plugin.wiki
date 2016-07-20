@@ -19,3 +19,4 @@
 #### Developer Notes
 
 - [Dev Notes](https://github.com/linz/QGIS-AIMS-Plugin/wiki/Developer-Notes)
+- [Test Coverage](https://github.com/linz/QGIS-AIMS-Plugin/wiki/Test-Coverage)
