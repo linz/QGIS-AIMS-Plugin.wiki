@@ -35,7 +35,7 @@ When you are placing the points, the 4819:2011 defines various address locations
 2. Building access point  
 3. Building centroid  
 4. Front centre setback  
-5. Property Access Point Set Back (Driveway frontage in the diagram below)
+5. Property Access Point Set Back (Driveway frontage in the diagram below)    
 6. Property centroid (we use parcel centroid)  
 
 ![](https://github.com/linz/QGIS-AIMS-Plugin/blob/master/doc/images/4819GeocodeLocations.PNG)
