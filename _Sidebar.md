@@ -15,6 +15,7 @@
 #### Environment
 
 - [Prerequisites](https://github.com/linz/QGIS-AIMS-Plugin/wiki/Prerequisites)
+- [Configuration](https://github.com/linz/QGIS-AIMS-Plugin/wiki/Plugin-configuration)
 
 #### Developer Notes
 
