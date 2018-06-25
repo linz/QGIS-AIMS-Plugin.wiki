@@ -1,4 +1,4 @@
-## Plugin Configuration 
+
 
 The Configuration file is read from the aims directory that must be created
 in the QGIS settings directory.
@@ -8,7 +8,7 @@ For example:
 * Linux `~/.qgis2/aims/aimsConfig.ini`
 
 
-### aimsConfig.ini
+# aimsConfig.ini
 
 The below can be used as a template for the aimsConfig.ini
 
