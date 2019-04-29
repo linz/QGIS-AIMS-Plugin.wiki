@@ -24,8 +24,8 @@ api: https://<aims server>:8080/aims/api
 
 [db]
 #database connection parameters
-user: <database-username>
-password: <database-password>
+user: *LINZ AD USERS TO LEAVE BLANK
+password: *LINZ AD USERS TO LEAVE BLANK
 host: <aims db Server>
 port: 5432
 name: linz_dev
